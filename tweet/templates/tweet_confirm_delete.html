@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+
+
+{% block title %}
+tweet page
+{% endblock title %}
+
+{% block content %}
+    <h1 class="text-center text-white mt-4">Are you sure that you want to delete the tweet?</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <button class="btn btn-danger">DELETE</button>
+        <a href="{% url 'tweet_list' %}" class="btn btn-success">Cancel</a>
+    </form>
+
+{% endblock content %} 
